@@ -1,4 +1,4 @@
-FROM ubuntu:24.04
+FROM debian:trixie-slim
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends wget ca-certificates && \
