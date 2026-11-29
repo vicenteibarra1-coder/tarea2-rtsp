@@ -2,6 +2,12 @@
 
 Se analiza qué ocurre con el servicio RTSP (MediaMTX + FFmpeg) al interceptar, inyectar y modificar su tráfico con Scapy, y al modificar métricas de red.
 
+## Video de demostración
+
+[Ver en YouTube](https://youtu.be/hFOerQ4Gb_Q) — https://youtu.be/hFOerQ4Gb_Q
+
+Muestra el proceso de interceptación, las 3 modificaciones de campos del protocolo, las 2 inyecciones con fuzzing y sus repercusiones sobre el servicio.
+
 ## Cambio en los Dockerfiles
 
 Los Dockerfiles de `servidor/` y `cliente/` usaban `ubuntu:24.04` como imagen base. Desde la red usada para esta tarea, los repositorios de Ubuntu (`archive.ubuntu.com`, `security.ubuntu.com`) no respondían (ni por HTTP ni por HTTPS), por lo que `apt-get update` fallaba al construir las imágenes.
